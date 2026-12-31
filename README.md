@@ -1,29 +1,34 @@
 # Yajat Suri
 
-**Backend developer** working in Python/FastAPI and Java/Spring Boot, with a focus on retrieval and AI applications.
-CSE (Big Data Analytics) at NSUT, Class of 2028 · New Delhi
+\<p align="center">   \<img src="./profile.svg" width="100%" alt="Developer profile" /> \</p>
 
-[LinkedIn](https://linkedin.com/in/yajat-suri) · [Email](mailto:yajat.suri.ug24@nsut.ac.in) · **Open to software engineering, AI and data internships**
+**Backend Developer** working in Python/FastAPI and Java/Spring Boot, with a focus on retrieval and AI applications.
+
+CSE (Big Data Analytics) at NSUT, Class of 2028 · New Delhi, India
+
+[LinkedIn](https://linkedin.com/in/yajat-suri) · [Email](mailto\:yajat.suri.ug24@nsut.ac.in) · **Open to Software Engineering, AI and Data Internships**
 
 ---
 
 ## Experience
 
-**Backend Developer Intern, EazyGrad** · Aug–Oct 2026
+### Backend Developer Intern — EazyGrad
+
+*August – October 2026*
 
 - Shipped the Enquiries feature end to end in a production FastAPI codebase, from data model and migration to REST endpoint.
 - Built a PostgreSQL-backed job queue so background tasks survive container restarts, without adding Redis.
 
-## Selected work
+## Selected Work
 
-### [YouTube Learning Assistant](https://github.com/yajatsuri/youtube-learning-assistant) · [Live demo](https://youtube-learning-assistant-frontend-c92b.onrender.com)
+### [YouTube Learning Assistant](https://github.com/yajatsuri/youtube-learning-assistant) · [Live Demo](https://youtube-learning-assistant-frontend-c92b.onrender.com)
 
 Turns YouTube videos into notes and answers questions with timestamp citations.
 
-- **Retrieval:** timestamp-aware chunking, local BGE embeddings, top-5 semantic search
-- **Evaluation:** relevant passage in the top 3 for 16/16 answerable questions across two videos (MRR ≈ 0.86)
-- **Robustness:** typed API errors, retry on malformed LLM output, untrusted-transcript guardrails
-- **Integration:** MCP server exposing timestamped video search
+- **Retrieval:** Timestamp-aware chunking, local BGE embeddings, top-5 semantic search.
+- **Evaluation:** Relevant passage in the top 3 for 16/16 answerable questions across two videos (MRR ≈ 0.86).
+- **Robustness:** Typed API errors, retry on malformed LLM output, untrusted-transcript guardrails.
+- **Integration:** MCP server exposing timestamped video search.
 
 `FastAPI` `Next.js` `LangChain` `FastEmbed` `MCP` `Docker`
 
@@ -34,33 +39,34 @@ Detects AI-generated images and returns a confidence score in under 2 seconds.
 ```mermaid
 flowchart LR
     UI[Next.js] --> API[Spring Boot API]
-    API --> ML[FastAPI ML service<br/>CLIP + logistic regression]
+    API --> ML["FastAPI ML Service<br/>CLIP + Logistic Regression"]
     API --> DB[(PostgreSQL)]
 ```
 
-- Three independently deployed services, secured with Google OAuth2 and stateless JWT
-- Deployed on AWS (EC2, Nginx, TLS, S3, RDS) and Vercel
+- Three independently deployed services, secured with Google OAuth2 and stateless JWT.
+- Deployed on AWS (EC2, Nginx, TLS, S3, RDS) and Vercel.
 
 `Java 21` `Spring Boot` `FastAPI` `PostgreSQL` `AWS` `Docker`
 
-### More
+### More Projects
 
-| Project | What it shows |
-|---|---|
-| [Student Score Predictor](https://github.com/yajatsuri/student-score-predictor) | Deployed ML pipeline, R² = 0.845 on 1,000+ records |
+| Project                                                                               | What it shows                                                                     |
+| :------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------- |
+| [Student Score Predictor](https://github.com/yajatsuri/student-score-predictor)       | Deployed ML pipeline, R² = 0.845 on 1,000+ records                                |
 | [HR Attrition Dashboard](https://github.com/yajatsuri/hr-attrition-tableau-dashboard) | Tableau analysis of 1,470 records: 30.5% attrition with overtime vs 10.4% without |
 
 ## Toolbox
 
-| Area | Tools |
-|---|---|
-| Languages | Java, Python, SQL, TypeScript |
-| Backend | Spring Boot, FastAPI, Hibernate/JPA, SQLAlchemy |
-| Data | PostgreSQL, MySQL, MongoDB |
-| AI | RAG, embeddings, MCP, LangChain, retrieval evaluation |
-| Infra and quality | AWS, Docker, Linux, CI/CD, JUnit 5, pytest, mypy |
+| Area                     | Tools                                                 |
+| :----------------------- | :---------------------------------------------------- |
+| Languages                | Java, Python, SQL, TypeScript                         |
+| Backend                  | Spring Boot, FastAPI, Hibernate/JPA, SQLAlchemy       |
+| Data                     | PostgreSQL, MySQL, MongoDB                            |
+| AI                       | RAG, Embeddings, MCP, LangChain, Retrieval Evaluation |
+| Infrastructure & Quality | AWS, Docker, Linux, CI/CD, JUnit 5, pytest, mypy      |
 
-## Also
+## Achievements
 
-- 250+ DSA problems solved on LeetCode in Java
-- Goldman Sachs India Hackathon 2026: ranked 3,457 of 15,963 nationally, 2nd of 568 at NSUT
+- **250+ DSA problems** solved on LeetCode in Java.
+- **Goldman Sachs India Hackathon 2026:** Ranked 3,457 out of 15,963 nationally and 2nd out of 568 participants at NSUT.
+
