@@ -1,115 +1,66 @@
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="30"/> Terminal
+# Yajat Suri
 
-```text
-                                  _       _       _
-                                 | | __ _| |_ ___| |__
-                                 | |/ _` | __/ __| '_ \
-                                 | | (_| | || (__| | | |
-                                 |_|\__,_|\__\___|_| |_|
+**Backend developer** working in Python/FastAPI and Java/Spring Boot, with a focus on retrieval and AI applications.
+CSE (Big Data Analytics) at NSUT, Class of 2028 · New Delhi
 
-                               YAJAT  S U R I
-                    ───────────────────────────────────────
+[LinkedIn](https://linkedin.com/in/yajat-suri) · [Email](mailto:yajat.suri.ug24@nsut.ac.in) · **Open to software engineering, AI and data internships**
 
-╭──────────────────────────────────────────────────────────────────────────────╮
-│ yajat@github:~$ whoami                                                       │
-├──────────────────────────────────────────────────────────────────────────────┤
-│                                                                              │
-│  👤 Name        Yajat Suri                                                   │
-│  🎓 University  NSUT (Computer Science • Big Data Analytics)                 │
-│  📍 Location    Delhi, India                                                 │
-│  💼 Role        Backend Developer                                            │
-│                                                                              │
-│  💻 Languages   Java • Python • SQL                                          │
-│  ⚙ Frameworks  Spring Boot • FastAPI                                        │
-│  🗄 Database    PostgreSQL • MySQL                                           │
-│  🐳 DevOps      Docker • Linux • Git                                         │
-│  🛠 IDEs        IntelliJ IDEA • VS Code                                      │
-│                                                                              │
-│  ❤️ Interests   Backend Engineering                                          │
-│                 Distributed Systems                                          │
-│                 AI Applications                                              │
-│                                                                              │
-│  🚀 Currently   Building production-ready backend applications               │
-│                                                                              │
-╰──────────────────────────────────────────────────────────────────────────────╯
-```
-## <img src="https://skillicons.dev/icons?i=java" width="25"/> Tech Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,postgres,mysql,docker,git,linux,github,idea,vscode&theme=dark&perline=6"/>
-</p>
-## 🚀 Featured Projects
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-### 🎥 AI YouTube Learning Assistant
-
-> AI-powered learning platform that converts YouTube videos into structured notes using LLMs.
-
-**Features**
-
-- Executive Summary
-- Detailed Notes
-- Transcript Generation
-- Key Takeaways
-- Communication Analysis
-
-**Tech**
-
-`FastAPI` `Gemini` `Docker`
-`PostgreSQL` `Next.js`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 📈 Student Score Predictor
-
-> End-to-end machine learning application that predicts student exam scores using behavioral and academic features.
-
-**Features**
-
-- Interactive Prediction Interface
-- Data Cleaning & Feature Engineering
-- Model Training & Evaluation
-- Real-time Score Prediction
-- Performance Visualization
-
-**Tech**
-
-`Python`
-`Scikit-Learn`
-`Pandas`
-`Streamlit`
-
-</tr>
-
-<tr>
-
-<td colspan="2">
-
-### 📊 HR Analytics Dashboard
-
-Interactive Power BI dashboard for workforce analytics and employee attrition.
-
-**Tech**
-
-`Power BI`
-
-</td>
-
-</tr>
-
-</table>
 ---
 
-<div align="center">
+## Experience
 
-### 💭 Philosophy
+**Backend Developer Intern, EazyGrad** · Aug–Oct 2026
 
-> **"Build software that solves real problems, not just coding problems."**
+- Shipped the Enquiries feature end to end in a production FastAPI codebase, from data model and migration to REST endpoint.
+- Built a PostgreSQL-backed job queue so background tasks survive container restarts, without adding Redis.
 
-</div>
+## Selected work
+
+### [YouTube Learning Assistant](https://github.com/yajatsuri/youtube-learning-assistant) · [Live demo](https://youtube-learning-assistant-frontend-c92b.onrender.com)
+
+Turns YouTube videos into notes and answers questions with timestamp citations.
+
+- **Retrieval:** timestamp-aware chunking, local BGE embeddings, top-5 semantic search
+- **Evaluation:** relevant passage in the top 3 for 16/16 answerable questions across two videos (MRR ≈ 0.86)
+- **Robustness:** typed API errors, retry on malformed LLM output, untrusted-transcript guardrails
+- **Integration:** MCP server exposing timestamped video search
+
+`FastAPI` `Next.js` `LangChain` `FastEmbed` `MCP` `Docker`
+
+### [AI Content Analyser](https://github.com/yajatsuri/ai-content-analyser) · [Demo](https://drive.google.com/file/d/1jICfgzUN4sq1d44PRTwhtCh5AB4r17nS/view?usp=sharing)
+
+Detects AI-generated images and returns a confidence score in under 2 seconds.
+
+```mermaid
+flowchart LR
+    UI[Next.js] --> API[Spring Boot API]
+    API --> ML[FastAPI ML service<br/>CLIP + logistic regression]
+    API --> DB[(PostgreSQL)]
+```
+
+- Three independently deployed services, secured with Google OAuth2 and stateless JWT
+- Deployed on AWS (EC2, Nginx, TLS, S3, RDS) and Vercel
+
+`Java 21` `Spring Boot` `FastAPI` `PostgreSQL` `AWS` `Docker`
+
+### More
+
+| Project | What it shows |
+|---|---|
+| [Student Score Predictor](https://github.com/yajatsuri/student-score-predictor) | Deployed ML pipeline, R² = 0.845 on 1,000+ records |
+| [HR Attrition Dashboard](https://github.com/yajatsuri/hr-attrition-tableau-dashboard) | Tableau analysis of 1,470 records: 30.5% attrition with overtime vs 10.4% without |
+
+## Toolbox
+
+| Area | Tools |
+|---|---|
+| Languages | Java, Python, SQL, TypeScript |
+| Backend | Spring Boot, FastAPI, Hibernate/JPA, SQLAlchemy |
+| Data | PostgreSQL, MySQL, MongoDB |
+| AI | RAG, embeddings, MCP, LangChain, retrieval evaluation |
+| Infra and quality | AWS, Docker, Linux, CI/CD, JUnit 5, pytest, mypy |
+
+## Also
+
+- 250+ DSA problems solved on LeetCode in Java
+- Goldman Sachs India Hackathon 2026: ranked 3,457 of 15,963 nationally, 2nd of 568 at NSUT
