@@ -1,19 +1,20 @@
 # Yajat Suri
 
-\<p align="center">   \<img src="./profile.svg" width="100%" alt="Developer profile" /> \</p>
+<p align="center">
+  <img src="./profile.svg" width="100%" alt="Yajat Suri — Developer Profile" />
+</p>
 
 **Backend Developer** working in Python/FastAPI and Java/Spring Boot, with a focus on retrieval and AI applications.
 
 CSE (Big Data Analytics) at NSUT, Class of 2028 · New Delhi, India
 
-[LinkedIn](https://linkedin.com/in/yajat-suri) · [Email](mailto\:yajat.suri.ug24@nsut.ac.in) · **Open to Software Engineering, AI and Data Internships**
+[LinkedIn](https://linkedin.com/in/yajat-suri) · [Email](mailto:yajat.suri.ug24@nsut.ac.in) · **Open to Software Engineering, AI and Data Internships**
 
 ---
 
 ## Experience
 
 ### Backend Developer Intern — EazyGrad
-
 *August – October 2026*
 
 - Shipped the Enquiries feature end to end in a production FastAPI codebase, from data model and migration to REST endpoint.
@@ -50,23 +51,22 @@ flowchart LR
 
 ### More Projects
 
-| Project                                                                               | What it shows                                                                     |
-| :------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------------- |
-| [Student Score Predictor](https://github.com/yajatsuri/student-score-predictor)       | Deployed ML pipeline, R² = 0.845 on 1,000+ records                                |
+| Project | What it shows |
+| :--- | :--- |
+| [Student Score Predictor](https://github.com/yajatsuri/student-score-predictor) | Deployed ML pipeline, R² = 0.845 on 1,000+ records |
 | [HR Attrition Dashboard](https://github.com/yajatsuri/hr-attrition-tableau-dashboard) | Tableau analysis of 1,470 records: 30.5% attrition with overtime vs 10.4% without |
 
 ## Toolbox
 
-| Area                     | Tools                                                 |
-| :----------------------- | :---------------------------------------------------- |
-| Languages                | Java, Python, SQL, TypeScript                         |
-| Backend                  | Spring Boot, FastAPI, Hibernate/JPA, SQLAlchemy       |
-| Data                     | PostgreSQL, MySQL, MongoDB                            |
-| AI                       | RAG, Embeddings, MCP, LangChain, Retrieval Evaluation |
-| Infrastructure & Quality | AWS, Docker, Linux, CI/CD, JUnit 5, pytest, mypy      |
+| Area | Tools |
+| :--- | :--- |
+| Languages | Java, Python, SQL, TypeScript |
+| Backend | Spring Boot, FastAPI, Hibernate/JPA, SQLAlchemy |
+| Data | PostgreSQL, MySQL, MongoDB |
+| AI | RAG, Embeddings, MCP, LangChain, Retrieval Evaluation |
+| Infrastructure & Quality | AWS, Docker, Linux, CI/CD, JUnit 5, pytest, mypy |
 
 ## Achievements
 
 - **250+ DSA problems** solved on LeetCode in Java.
 - **Goldman Sachs India Hackathon 2026:** Ranked 3,457 out of 15,963 nationally and 2nd out of 568 participants at NSUT.
-
