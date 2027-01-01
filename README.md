@@ -1,7 +1,7 @@
 # Yajat Suri
 
 <p align="center">
-  <img src="./profile.svg" width="100%" alt="Yajat Suri — Developer Profile" />
+  <img src="./profile.svg?v=2" width="100%" alt="Yajat Suri — Developer Profile" />
 </p>
 
 **Backend Developer** working in Python/FastAPI and Java/Spring Boot, with a focus on retrieval and AI applications.
